@@ -14,3 +14,7 @@ Simple IP Check Page
 直接丢到cloudflare 的Pages里面使用就行
 <img width="1890" height="791" alt="未标题-1" src="https://github.com/user-attachments/assets/dd0a70bd-cc72-4a77-b084-206852ddadd6" />
 部署完成后在自定义域添加自己的域名
+
+更新ct8废物利用图床
+直接丢进去改名index就能用
+<img width="939" height="1260" alt="image" src="https://github.com/user-attachments/assets/e636a36c-3f1d-4a24-bef8-feb28dd298dd" />
